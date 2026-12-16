@@ -1,0 +1,13 @@
+# Millennium Cohort Study data may not be redistributed (UK Data Service End User Licence)
+*.sav
+*.dta
+*.tab
+*.pkl
+*.parquet
+# Outputs are regenerated from the data; individual-level intermediates must never be committed
+tables/
+cache/
+*.docx
+node_modules/
+__pycache__/
+.DS_Store
