@@ -1,0 +1,6 @@
+{
+  "name": "mcs-temperament-tables",
+  "private": true,
+  "description": "Builds the APA-formatted Word tables from the CSV output of the analysis scripts",
+  "dependencies": { "docx": "9.8.1" }
+}
