@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Analysis code: Infant temperament at 9 months and substance use from early adolescence to young adulthood (UK Millennium Cohort Study)"
+type: software
+license: MIT
+repository-code: "https://github.com/SDUygun-2412/mcs-infant-temperament-substance-use"
+version: 1.0.0
+authors:
+  - family-names: Uygun
+    given-names: Sabide Duygu
+    orcid: "https://orcid.org/0000-0003-1177-7256"
+    affiliation: "Department of Child and Adolescent Psychiatry, Ankara University School of Medicine"
+  - family-names: Menteşe-Babayiğit
+    given-names: Tuğba
+    affiliation: "Department of Child and Adolescent Psychiatry, Ankara University School of Medicine"
+  - family-names: Temeltürk
+    given-names: Rahime Duygu
+    affiliation: "Department of Child and Adolescent Psychiatry, Ankara University School of Medicine"
+  - family-names: Açıkel
+    given-names: Sadettin Burak
+    affiliation: "Department of Child and Adolescent Psychiatry, Ankara University School of Medicine"
+  - family-names: Çıkılı-Uytun
+    given-names: Merve
+    affiliation: "Department of Child and Adolescent Psychiatry, Ankara University School of Medicine"
+  - family-names: Yürümez
+    given-names: Esra
+    affiliation: "Department of Child and Adolescent Psychiatry, Ankara University School of Medicine"
+  - family-names: Uyaroğlu
+    given-names: Arda
+    affiliation: "Artificial Intelligence and Data Engineering, Graduate School of Natural and Applied Sciences, Ankara University"
+  - family-names: Öztop
+    given-names: Didem Behice
+    affiliation: "Department of Child and Adolescent Psychiatry, Ankara University School of Medicine"
